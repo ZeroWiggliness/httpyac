@@ -115,7 +115,7 @@
     "encodeurl": "^3.0.0",
     "eventsource": "^5.1.1",
     "filesize": "^11.0.23",
-    "globby": "^16.2.4",
+    "globby": "^17.0.0",
     "google-protobuf": "^4.0.2",
     "got": "^16.2.0",
     "grpc-js-reflection-client": "^1.4.2",
